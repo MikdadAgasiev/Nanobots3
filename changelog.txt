@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 5.9.24
+Date: 2026-12-05
+  Graphics:
+    - Restyled the two shortcut buttons with matching square frames and original in-game sprites: the nano emitter inside a square work boundary, and a gun turret supplied with a magazine.
+---------------------------------------------------------------------------------------------------
 Version: 5.9.23
 Date: 2026-12-05
   Graphics:
