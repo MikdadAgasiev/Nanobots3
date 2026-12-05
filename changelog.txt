@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 5.9.23
+Date: 2026-12-05
+  Graphics:
+    - Added distinct shortcut button icons for work radius display and automatic turret ammunition supply.
+---------------------------------------------------------------------------------------------------
 Version: 5.9.22
 Date: 2026-12-05
   Graphics:

@@ -8,9 +8,9 @@ data:extend({
         order = "a[nanobots]-b[toggle-radius]",
         action = "lua",
         toggleable = true,
-        icon = "__Nanobots3__/graphics/icons/nano-gun.png",
+        icon = "__Nanobots3__/graphics/icons/nano-shortcut-radius.png",
         icon_size = 64,
-        small_icon = "__Nanobots3__/graphics/icons/nano-gun.png",
+        small_icon = "__Nanobots3__/graphics/icons/nano-shortcut-radius.png",
         small_icon_size = 64
     }
 })
