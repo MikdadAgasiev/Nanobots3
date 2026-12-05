@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 5.9.22
+Date: 2026-12-05
+  Graphics:
+    - The ammunition-switch shortcut now shows thermites and construction nanobots on opposite sides of a diagonal split.
+---------------------------------------------------------------------------------------------------
 Version: 5.9.21
 Date: 2026-11-27
   Bugfixes:
