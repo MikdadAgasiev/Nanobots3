@@ -63,9 +63,9 @@ data:extend({
         name = "nanobots-toggle-auto-defense",
         action = "lua",
         toggleable = true,
-        icon = "__Nanobots3__/graphics/icons/nano-gun.png",
+        icon = "__Nanobots3__/graphics/icons/nano-shortcut-defense.png",
         icon_size = 64,
-        small_icon = "__Nanobots3__/graphics/icons/nano-gun.png",
+        small_icon = "__Nanobots3__/graphics/icons/nano-shortcut-defense.png",
         small_icon_size = 64,
         order = "a[nanobots]-c[auto-defense]"
     },
