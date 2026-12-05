@@ -79,8 +79,8 @@ data:extend({
         type = "shortcut", name = "nanobots-switch-ammo",
         action = "lua", toggleable = false,
         associated_control_input = "nanobots-switch-ammo",
-        icon = "__Nanobots3__/graphics/icons/nano-gun.png", icon_size = 64,
-        small_icon = "__Nanobots3__/graphics/icons/nano-gun.png", small_icon_size = 64,
+        icon = "__Nanobots3__/graphics/icons/nano-ammo-switch.png", icon_size = 64,
+        small_icon = "__Nanobots3__/graphics/icons/nano-ammo-switch.png", small_icon_size = 64,
         order = "a[nanobots]-d[switch-ammo]"
     },
 
