@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 5.9.24
+Date: 2026-12-11
+  Graphics:
+    - Updated the work range shortcut to show a character in a green square with outward arrows, and the automatic defense shortcut to show a gun turret with a green check mark.
+---------------------------------------------------------------------------------------------------
 Version: 5.9.23
 Date: 2026-12-05
   Graphics:
